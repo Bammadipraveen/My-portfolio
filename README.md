@@ -1,11 +1,5 @@
 # Bammadi Praveen | Developer Portfolio
 
-\<p align="center">   \<strong>Personal Portfolio Website\</strong>\<br/>   Showcasing My Skills, Projects, Experience & Creative Work \</p>
-
-\<p align="center">   \<a href="[https://bammadi-praveen-portfolio.netlify.app](https://bammadi-praveen-portfolio.netlify.app)">Live Demo\</a> •   \<a href="[https://github.com/YOUR_USERNAME/bammadi-praveen-portfolio](https://github.com/YOUR_USERNAME/bammadi-praveen-portfolio)">GitHub Repository\</a> \</p>
-
----
-
 ## 📌 Overview
 
 A modern, responsive personal portfolio website designed to present my technical background, development skills, projects, certifications, achievements, and creative video editing work.
